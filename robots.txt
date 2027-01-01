@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://drunk-kraken.github.io/sitemap.xml
+Sitemap: https://drunk-kraken.github.io/blood-harbor/sitemap.xml
